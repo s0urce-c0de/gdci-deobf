@@ -7,7 +7,9 @@ var l,
     aa = function (b) {
         var g = 0;
         return function () {
-            return g < b.length ? { done: false, value: b[g++] } : { done: true };
+            return g < b.length
+                ? { done: false, value: b[g++] }
+                : { done: true };
         };
     },
     ba =
@@ -55,7 +57,11 @@ ea("Symbol", function (b) {
     if (b) return b;
     var g = function (a, n) {
         this.ha = a;
-        ba(this, "description", { configurable: true, writable: true, value: n });
+        ba(this, "description", {
+            configurable: true,
+            writable: true,
+            value: n,
+        });
     };
     g.prototype.toString = function () {
         return this.ha;
@@ -224,7 +230,8 @@ var ra = function (b, g, m) {
         for (; b.ha.ha;)
             try {
                 var g = b.Ea(b.ha);
-                if (g) return ((b.ha.Jc = false), { value: g.value, done: false });
+                if (g)
+                    return ((b.ha.Jc = false), { value: g.value, done: false });
             } catch (m) {
                 ((b.ha.tb = void 0), qa(b.ha, m));
             }
@@ -614,7 +621,8 @@ ea("Map", function (b) {
                     return false;
                 var e = d.entries(),
                     f = e.next();
-                if (f.done || f.value[0] != h || "s" != f.value[1]) return false;
+                if (f.done || f.value[0] != h || "s" != f.value[1])
+                    return false;
                 f = e.next();
                 return f.done ||
                     4 != f.value[0].x ||
@@ -769,7 +777,8 @@ ea("String.prototype.startsWith", function (b) {
               var c = k.length,
                   a = g.length;
               m = Math.max(0, Math.min(m | 0, k.length));
-              for (var n = 0; n < a && m < c;) if (k[m++] != g[n++]) return false;
+              for (var n = 0; n < a && m < c;)
+                  if (k[m++] != g[n++]) return false;
               return n >= a;
           };
 });
@@ -944,7 +953,10 @@ ea("String.prototype.matchAll", function (b) {
                           if (c) return { value: void 0, done: true };
                           var n = m.exec(k);
                           if (!n)
-                              return ((c = true), { value: void 0, done: true });
+                              return (
+                                  (c = true),
+                                  { value: void 0, done: true }
+                              );
                           "" === n[0] && (m.lastIndex += 1);
                           return { value: n, done: false };
                       },
@@ -1888,7 +1900,9 @@ Sc.prototype.ha = null;
 Sc.prototype.getOptions = function () {
     var b;
     (b = this.ha) ||
-        ((b = {}), Tc(this) && ((b[0] = true), (b[1] = true)), (b = this.ha = b));
+        ((b = {}),
+        Tc(this) && ((b[0] = true), (b[1] = true)),
+        (b = this.ha = b));
     return b;
 };
 var Uc,
@@ -2747,7 +2761,10 @@ $d.prototype.abort = function () {
 $d.prototype.Ob = function () {
     this.ha &&
         (this.tb &&
-            ((this.tb = false), (this.Jc = true), this.ha.abort(), (this.Jc = false)),
+            ((this.tb = false),
+            (this.Jc = true),
+            this.ha.abort(),
+            (this.Jc = false)),
         je(this, true));
     $d.OW.Ob.call(this);
 };
@@ -2988,7 +3005,8 @@ y.prototype.play = function (b, g, m, k, c, a) {
 var Ae = function (b) {
     for (var g in b.Ea) {
         var m = b.Ea[g];
-        if (m && (m.zva || !(1e3 * b.ha.currentTime > m.Oea + b.Bd))) return true;
+        if (m && (m.zva || !(1e3 * b.ha.currentTime > m.Oea + b.Bd)))
+            return true;
     }
     return false;
 };
@@ -5646,7 +5664,9 @@ var wj = function (b, g) {
         return true;
     },
     Nj = function (b, g, m, k) {
-        return Kj(b, g, void 0 === k ? false : k) ? (Mj(m, b, true, true), true) : false;
+        return Kj(b, g, void 0 === k ? false : k)
+            ? (Mj(m, b, true, true), true)
+            : false;
     },
     Oj = function (b, g, m) {
         if (!g) return null;
@@ -39994,7 +40014,9 @@ Rp.prototype.Cw = function (b) {
         });
     if (b.ec.get(mf))
         b.button.on("click", function () {
-            th("TUTORIAL_DONE", false) ? Lp(g.ha.Lc.ha) : Yo(g.ha.Lc.ha, "skip");
+            th("TUTORIAL_DONE", false)
+                ? Lp(g.ha.Lc.ha)
+                : Yo(g.ha.Lc.ha, "skip");
         });
     if (b.ec.get(nf))
         b.button.on("click", function () {
@@ -40911,7 +40933,9 @@ Qq.prototype.tick = function () {
                           : n.gotoAndStop("idle"));
             if (b.Ea[4] && m.KI) {
                 if ((n = m.KI.ec.get(wi)))
-                    ((b.Ea[4] = false), g.dispatchEvent(n.eventId), A.z8.play());
+                    ((b.Ea[4] = false),
+                        g.dispatchEvent(n.eventId),
+                        A.z8.play());
             } else if (
                 ((k = b.ha),
                 (n = b.Bd),
@@ -41126,7 +41150,9 @@ var br = function (b) {
                   Kj(c, b.node.tags.W[0]),
                   (k.text.x = 60),
                   (k.text.lineWidth = 167))
-                : ((c.visible = false), (k.text.x = 10), (k.text.lineWidth = 217));
+                : ((c.visible = false),
+                  (k.text.x = 10),
+                  (k.text.lineWidth = 217));
             Mj(b.ha, k, true, true);
             k.text.text = Dh(Wq(b.node));
             Ig && ((k.text.x = 225), (k.text.textAlign = "right"));
@@ -41396,7 +41422,10 @@ tr.prototype.tick = function () {
             c = b.ha.Lc.Dk;
         0 < k.CA.length && !m.J4 && 3 > m.Naa && (A.Gna.play(), m.Naa++);
         if (!(0 < C(c.ha)))
-            if ((c.tb[4] || (m.J4 = false), m.J4 || 0 >= k.CA.length || !c.Ea[4]))
+            if (
+                (c.tb[4] || (m.J4 = false),
+                m.J4 || 0 >= k.CA.length || !c.Ea[4])
+            )
                 0 >= k.CA.length && (m.Naa = 0);
             else {
                 a: {
@@ -41615,7 +41644,8 @@ Dr.prototype.tick = function () {
             K.fixedRotation = true;
             K.updateMassProperties();
             E.Qs = K;
-        } else !u && E.Qs && (g.removeBody(E.Qs), (E.sY = false), (E.Qs = null));
+        } else
+            !u && E.Qs && (g.removeBody(E.Qs), (E.sY = false), (E.Qs = null));
         E.Qs &&
             (f.visible
                 ? (E.sY || (g.addBody(E.Qs), (E.sY = true)),
@@ -43434,7 +43464,8 @@ Vs.prototype.Cw = function (b) {
             return 1 == m.totalFrames;
         });
         b = p(b);
-        for (var g = b.next(); !g.done; g = b.next()) g.value.tickEnabled = false;
+        for (var g = b.next(); !g.done; g = b.next())
+            g.value.tickEnabled = false;
     }
 };
 var Ws = ["0star", "1star", "2star", "3star"],
@@ -43613,7 +43644,10 @@ var qs = function (b) {
             b.Ea.dA.LI.pM = k || 0;
             b.Ea.dA.LI.text = h(k);
             a &&
-                createjs.Tween.get(b.Ea.dA.LI, { override: true, useTicks: true })
+                createjs.Tween.get(b.Ea.dA.LI, {
+                    override: true,
+                    useTicks: true,
+                })
                     .to({ pM: g }, 20)
                     .addEventListener("change", function () {
                         b.Ea.dA.LI.text = h(b.Ea.dA.LI.pM);
@@ -44898,7 +44932,11 @@ Tt.prototype.tick = function () {
             m = g.next()
         ) {
             m = m.value;
-            for (var k = true, c = p(m.Qea), a = c.next(); !a.done; a = c.next())
+            for (
+                var k = true, c = p(m.Qea), a = c.next();
+                !a.done;
+                a = c.next()
+            )
                 m.Qea[0].z != a.value.z && (k = false);
             if (k) {
                 this.Ea.sI = true;
@@ -45118,11 +45156,10 @@ var Xt = function (b) {
                 n == m
                     ? (m.x = h)
                     : (createjs.Tween.removeTweens(n),
-                      createjs.Tween.get(n, { override: true, useTicks: true }).to(
-                          { x: h },
-                          5,
-                          createjs.Ease.cubicOut
-                      ),
+                      createjs.Tween.get(n, {
+                          override: true,
+                          useTicks: true,
+                      }).to({ x: h }, 5, createjs.Ease.cubicOut),
                       k &&
                           0 == a &&
                           (createjs.Tween.get(n, { useTicks: true }).to(
